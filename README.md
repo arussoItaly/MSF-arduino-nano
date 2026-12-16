@@ -62,6 +62,8 @@ Nel codice è presente una sezione di configurazioni in modo da cambiare il comp
 
 #### Modulo RCC02
 
+<img width="150" height="291" alt="Collegamenti modulo RCC02" src="images/ModuloRCC02.png" />
+
 Posizionamento delle uscite 
 Modulo visto da sotto (si individua a sinistra la scritta VDD) e poi proseguendo verso destra P e T
 
@@ -89,7 +91,7 @@ VDD GND P T
   - GND
   - Resistenza 220 ohm => D3 Arduino
 
-#### RTC (opzionale ma consigliato)
+#### RTC (opzionale ma altamente consigliato MSF si riceve solo la notte in Italia)
   - CLK (pin 7) => D4 Arduino
   - DAT (pin 6) => D5 Arduino
   - RST (pin 5) => D6 Arduino 
