@@ -133,6 +133,17 @@ Per il led ed il bottone che sono opzionali ho praticato due buchi nella scatola
 
 La scatola è piccola ed è molto precisa quindi ho scelto di utilizzare per i collegamenti interni dei fili piuttosto piccoli da 30AWG (diametro del conduttore circa 0,25 mm).
 
+A seconda delle dimensioni del clone, che può variare di pochi millimetri, ci sono due possibilità di alloggiamento:
+* Opzione 1
+  
+Togliere il fermo previsto nel caso in cui la scatola sia utilizzato per un ESP32 e limare leggermente l'Arduino nano in modo da inserirlo nel fermo.
+
+<img width="124" height="200" alt="Montaggio dentro la scatola togliere il fermo per ESP32" src="images/Scatola.png" /> <img width="131" height="200" alt="Montaggio dentro la scatola  limare la scheda" src="images/ScatolaInserimentoArduino.png" />
+
+* Opzione 2
+  
+Alloggiare l'Arduino capovolto in questo caso però l'alloggiamento sarà un po' lasco e si dovrà fissare meglio per evitare che si sposti inserendo e togliendo l'usb.
+
 Per centrare esattamente l'uscita USBC dell'Arduino con il foro della scatola ho messo sotto l'Arduino un piccolo spessore di gomma e fissato ai lati l'Arduino con degli spessori in legno.
 
 <img width="300" height="185" alt="Montaggio dentro la scatola 1" src="images/Montaggio1.png" />
